@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Payment</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: url('images/p.png') no-repeat center center fixed;
+      background-size: cover;
+      margin: 0;
+      padding: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      position: relative;
+    }
+
+    body::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      height: 100%;
+      width: 100%;
+      background-color: rgba(255, 255, 255, 0.3);
+      z-index: -1;
+    }
+
+    h2 {
+      position: absolute;
+      top: 40px;
+      width: 100%;
+      text-align: center;
+      color: #3e2723;
+      margin: 0;
+    }
+
+    .payment-form {
+      background: #fff;
+      padding: 20px;
+      max-width: 450px;
+      width: 90%;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      z-index: 1;
+      box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    }
+
+    .payment-form label {
+      margin-bottom: 15px;
+      width: 100%;
+      font-weight: bold;
+    }
+
+    .payment-form input[type="text"] {
+      width: 100%;
+      padding: 8px;
+      margin-top: 5px;
+      border: 1px solid #aaa;
+      border-radius: 4px;
+    }
+
+    .or-text {
+      margin: 10px 0;
+      font-weight: bold;
+      color: #3e2723;
+    }
+
+    .qr-section {
+      display: flex;
+      justify-content: space-around;
+      flex-wrap: wrap;
+      margin: 20px 0;
+      width: 100%;
+    }
+
+    .qr-box {
+      text-align: center;
+      margin-bottom: 15px;
+    }
+
+    .qr-box img {
+      width: 120px;
+      height: 120px;
+      border-radius: 10px;
+      border: 1px solid #ccc;
+    }
+
+    .qr-box p {
+      margin-top: 8px;
+      font-weight: bold;
+      font-size: 14px;
+      color: #3e2723;
+    }
+
+    .payment-form input[type="submit"] {
+      margin-top: 20px;
+      padding: 10px 24px;
+      background-color: #3e2723;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    .payment-form input[type="submit"]:hover {
+      background-color: #5d4037;
+    }
+
+    .back-home {
+      margin-top: 15px;
+      text-align: center;
+    }
+
+    .back-home a {
+      display: inline-block;
+      padding: 10px 20px;
+      background-color: #3e2723;
+      color: white;
+      text-decoration: none;
+      border-radius: 6px;
+    }
+
+    .back-home a:hover {
+      background-color: #5d4037;
+    }
+  </style>
+</head>
+<body>
+  <h2>Payment Details</h2>
+
+  <form class="payment-form">
+    <label>Card Number:
+      <input type="text" placeholder="Enter your card number" required>
+    </label>
+
+    <div class="or-text">OR</div>
+
+    <div class="qr-section">
+      <div class="qr-box">
+        <img src="images/phonepay.png" alt="PhonePe QR">
+        <p>PhonePe</p>
+      </div>
+      <div class="qr-box">
+        <img src="images/gpay.png" alt="Google Pay QR">
+        <p>Google Pay</p>
+      </div>
+      <div class="qr-box">
+        <img src="images/paytm.png" alt="Paytm QR">
+        <p>Paytm</p>
+      </div>
+    </div>
+
+    <input type="submit" value="Pay Now">
+
+    <!-- Back to Home Button -->
+    <div class="back-home">
+      <a href="index.html">← Back to Home</a>
+    </div>
+  </form>
+
+  <!-- Payment Success Script with Sound -->
+  <script>
+    document.querySelector('.payment-form').addEventListener('submit', function(event) {
+      event.preventDefault(); // Prevent form from submitting immediately
+
+      // Play success sound
+      const audio = new Audio('pop.mp3'); // Make sure this file exists
+      audio.play();
+
+      // Show alert popup
+      alert("✅ Payment is completed!");
+
+      // Redirect after 1 second
+      setTimeout(function () {
+        window.location.href = 'thankyou.html';
+      }, 1000);
+    });
+  </script>
+</body>
+</html>

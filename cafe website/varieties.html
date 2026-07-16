@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Coffee Varieties</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      background: url('images/coffee-bg.jpg') no-repeat center center fixed;
+      background-size: cover;
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    .overlay {
+      background-color: rgba(255, 255, 255, 0.9);
+      padding: 40px 20px;
+      min-height: 100vh;
+      position: relative;
+    }
+
+    h2 {
+      text-align: center;
+      color: #3e2723;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      padding: 20px;
+    }
+
+    .coffee-box {
+      background-color: #fff;
+      border-radius: 10px;
+      padding: 15px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      text-align: center;
+      transition: transform 0.3s;
+    }
+
+    .coffee-box:hover {
+      transform: scale(1.03);
+    }
+
+    .coffee-box img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 8px;
+    }
+
+    .coffee-box h3 {
+      margin: 10px 0 5px;
+      color: #3e2723;
+    }
+
+    .coffee-box p {
+      font-size: 14px;
+      color: #555;
+    }
+
+    .price {
+      margin-top: 10px;
+      font-weight: bold;
+      color: #3e2723;
+    }
+
+    .more-btn, .home-btn {
+      display: block;
+      margin: 20px auto;
+      text-align: center;
+      padding: 12px 24px;
+      background-color: #3e2723;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      text-decoration: none;
+      width: fit-content;
+    }
+
+    .more-btn:hover, .home-btn:hover {
+      background-color: #5d4037;
+    }
+  </style>
+</head>
+<body>
+  <div class="overlay">
+    <h2>Select Your Favorite Coffee</h2>
+    <div class="grid">
+      <div class="coffee-box">
+        <img src="images/Espresso.png" alt="Espresso">
+        <h3>Espresso</h3>
+        <p>Strong and bold coffee served without milk. Ideal for a quick caffeine kick.</p>
+        <div class="price">₹120</div>
+      </div>
+
+      <div class="coffee-box">
+        <img src="images/latte.png" alt="Latte">
+        <h3>Latte</h3>
+        <p>A creamy blend of espresso and steamed milk with a light foam topping.</p>
+        <div class="price">₹150</div>
+      </div>
+
+      <div class="coffee-box">
+        <img src="images/cappuccino.png" alt="Cappuccino">
+        <h3>Cappuccino</h3>
+        <p>Balanced mix of espresso, steamed milk, and rich foam. A classic choice.</p>
+        <div class="price">₹140</div>
+      </div>
+
+      <div class="coffee-box">
+        <img src="images/mocha coffee.jpeg" alt="Mocha">
+        <h3>Mocha</h3>
+        <p>Chocolate-flavored coffee delight. Perfect for sweet tooth coffee lovers.</p>
+        <div class="price">₹160</div>
+      </div>
+
+      <div class="coffee-box">
+        <img src="images/caffee macchiato.jpeg" alt="Macchiato">
+        <h3>Macchiato</h3>
+        <p>Espresso topped with a small amount of milk foam. Strong and smooth.</p>
+        <div class="price">₹130</div>
+      </div>
+    </div>
+
+    <!-- See More Button -->
+    <a href="more varieties.html" class="more-btn">See More Coffee Models</a>
+
+    <!-- Back to Home Page Button -->
+    <a href="index.html" class="home-btn">Back to Home Page</a>
+  </div>
+</body>
+</html>

@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Coffee Details</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h2>Coffee Details</h2>
+  <div id="coffeeDesc"></div>
+
+  <script>
+    const urlParams = new URLSearchParams(window.location.search);
+    const coffee = urlParams.get('coffee');
+    const descriptions = {
+      espresso: "Strong and black, served without milk.",
+      latte: "Espresso with steamed milk and light foam.",
+      cappuccino: "Equal parts espresso, steamed milk, and foam."
+    };
+    document.getElementById('coffeeDesc').innerText = descriptions[coffee] || "Coffee not found.";
+  </script>
+</body>
+</html>

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Book a Table</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: url('images/tablepic.png') no-repeat center center fixed;
+      background-size: cover;
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      position: relative;
+    }
+
+    body::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      height: 100%;
+      width: 100%;
+      background-color: rgba(255, 255, 255, 0.3); /* optional light overlay */
+      z-index: -1;
+    }
+
+    .booking-form {
+      display: flex;
+      flex-direction: column;
+      max-width: 400px;
+      width: 100%;
+      background: #ffffffee; /* slightly transparent white */
+      padding: 20px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    }
+
+    .booking-form label {
+      margin-bottom: 15px;
+      color: #3e2723;
+    }
+
+    .booking-form input[type="submit"] {
+      margin-top: 10px;
+      padding: 10px;
+      background-color: #3e2723;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .booking-form input[type="submit"]:hover {
+      background-color: #5d4037;
+    }
+
+    h2 {
+      text-align: center;
+      color: #3e2723;
+      margin-bottom: 20px;
+    }
+
+    /* Back to Home Button */
+    .back-btn {
+      margin-top: 15px;
+      padding: 10px;
+      background-color: #3e2723;
+      color: white;
+      text-align: center;
+      text-decoration: none;
+      border-radius: 5px;
+    }
+
+    .back-btn:hover {
+      background-color: #5d4037;
+    }
+  </style>
+</head>
+<body>
+  <form class="booking-form" action="payment.html">
+    <h2>Table Booking</h2>
+    <label>Name: <input type="text" required></label>
+    <label>Date: <input type="date" required></label>
+    <label>Time: <input type="time" required></label>
+    <label>Guests: <input type="number" min="1" required></label>
+    <input type="submit" value="Proceed to Payment">
+    <a href="index.html" class="back-btn">← Back to Home</a>
+  </form>
+</body>
+</html>
